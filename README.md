@@ -1,6 +1,6 @@
 # Домашнее задание к занятию "2. DOM"
 
-[![Build status](https://ci.appveyor.com/api/projects/status/cw4pthumfduv0c1b?svg=true)](https://ci.appveyor.com/project/Alex-EDG/hw-ahj-dom-goblin-game)
+[![Build status](https://ci.appveyor.com/api/projects/status/bdailumtvqx4l4b0?svg=true)](https://ci.appveyor.com/project/Alex-EDG/hw-ahj-dom-loading-and-sorting)
 
 [Github Pages](https://alex-edg.github.io/HW_ahj_dom_loading_and_sorting/)
 
